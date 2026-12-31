@@ -111,7 +111,10 @@ async function consultar(de,ate){
   for(const r of achados){const k=r.cnpj||r.empresa||r.documento;empresas.has(k)?empresas.get(k).push(r):empresas.set(k,[r])}
   const periodo=de===ate?extenso(de):br(de)+' a '+br(ate);
   if(!achados.length){
-    const vazio=inicio>fim?'Período ainda não coletado':edicoes||faltam.length?'Nenhuma licença deferida':de===ate?'Não houve Diário Oficial neste dia':'Não houve Diário Oficial neste período';
+    const vazio=inicio>fim||(faltam.length&&!edicoes)?'Período ainda não coletado'
+      :edicoes?'Nenhuma licença deferida'
+      :de===hoje()?'Sem Diário Oficial até a última coleta'
+      :de===ate?'Não houve Diário Oficial neste dia':'Não houve Diário Oficial neste período';
     return mostrar(vazio,periodo,avisos);
   }
   mostrar(n(achados.length,'processo deferido','processos deferidos'),periodo+' · '+n(empresas.size,'empresa','empresas'),avisos);
