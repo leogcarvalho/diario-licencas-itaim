@@ -1,0 +1,73 @@
+name: coleta e publicação
+
+on:
+  schedule:
+    - cron: "7 11 * * *"   # 8h07 em São Paulo (o GitHub pode atrasar um pouco)
+  workflow_dispatch:
+    inputs:
+      de:
+        description: "Coletar desde (AAAA-MM-DD). Vazio = coleta diária normal"
+        required: false
+      ate:
+        description: "Coletar até (AAAA-MM-DD). Vazio = hoje"
+        required: false
+  push:
+    branches: [main]
+    paths: ["site/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coletar-e-publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Testar o coletor
+        run: python3 -m unittest discover -s testes
+
+      - name: Coletar o Diário Oficial
+        id: coletar
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          DE: ${{ inputs.de }}
+          ATE: ${{ inputs.ate }}
+        run: python3 coletor/coletar.py ${DE:+--de "$DE"} ${ATE:+--ate "$ATE"}
+
+      - name: Guardar os dados
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados
+          git diff --cached --quiet && exit 0
+          git commit -m "Dados do Diário Oficial de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git pull --rebase
+          git push
+
+      - name: Montar o site
+        run: mkdir _site && cp -r site/. _site/ && cp -r dados _site/dados
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - name: Publicar
+        id: publicar
+        uses: actions/deploy-pages@v5
+
+      - name: Avisar se a coleta falhou
+        if: steps.coletar.outcome == 'failure'
+        run: echo "::error::A coleta de um ou mais dias falhou. Veja o passo 'Coletar o Diário Oficial'." && exit 1

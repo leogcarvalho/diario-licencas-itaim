@@ -47,6 +47,17 @@ class Testes(unittest.TestCase):
         self.assertEqual(coletar.ler_edicoes(p), [("2", "313ª Extra", True), ("1", "312ª", False)])
         self.assertEqual(coletar.ler_edicoes("<html></html>"), [])
 
+    def test_dia_sem_edicao_exige_aviso_do_portal(self):
+        original = coletar.requisitar
+        try:
+            coletar.requisitar = lambda *a, **k: "<p>Sem publica&ccedil;&otilde;es no dia 31/12/2026.</p>"
+            self.assertEqual(coletar.coletar_dia(coletar.date(2026, 12, 31))["edicoes"], 0)
+            coletar.requisitar = lambda *a, **k: "<p>Site novo</p>"
+            with self.assertRaises(coletar.ErroColeta):
+                coletar.coletar_dia(coletar.date(2026, 12, 31))
+        finally:
+            coletar.requisitar = original
+
 
 if __name__ == "__main__":
     unittest.main()

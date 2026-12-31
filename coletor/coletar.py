@@ -115,9 +115,12 @@ def extrair(pagina):
 def coletar_dia(dia):
     dta = dia.strftime("%d/%m/%Y")
     primeira = requisitar(f"{BASE}&dta={urllib.parse.quote(dta, safe='')}")
-    if "diarioaberto" not in primeira and "selectEdicoes" not in primeira:
-        raise ErroColeta(f"{dta}: página em formato inesperado ({len(primeira)} caracteres)")
     edicoes = ler_edicoes(primeira)
+    if not edicoes:
+        # Só aceita "dia sem Diário" se o portal disser isso; senão, o site pode ter mudado.
+        if f"Sem publicações no dia {dta}" in limpar(primeira):
+            return {"edicoes": 0, "publicacoes": 0, "registros": []}
+        raise ErroColeta(f"{dta}: página em formato inesperado ({len(primeira)} caracteres)")
     paginas = [primeira]
     for id_edicao, _, selecionada in edicoes:
         if not selecionada:
@@ -130,7 +133,7 @@ def coletar_dia(dia):
         total += n
         for r in achados:
             registros[r["documento"] or r["processo"] or r["texto"]] = r
-    if edicoes and total == 0:
+    if total == 0:
         raise ErroColeta(f"{dta}: há edição, mas nenhuma publicação foi lida; o site pode ter mudado")
     return {"edicoes": len(edicoes), "publicacoes": total,
             "registros": sorted(registros.values(), key=lambda r: (r["processo"] or "", r["documento"] or ""))}
@@ -194,14 +197,16 @@ def main():
     hoje = datetime.now(FUSO).date()
     fim = min(a.ate or hoje, hoje)
     if a.de:
-        inicio = a.de
+        dias = [a.de + timedelta(days=n) for n in range((fim - a.de).days + 1)]
     else:
-        ultimo = max(dias_coletados(), default=None)
-        inicio = hoje - timedelta(days=DIAS_REVISAO)
-        if ultimo:  # cobre também dias perdidos por falhas anteriores
-            inicio = min(inicio, date.fromisoformat(ultimo) + timedelta(days=1))
-    falhas, dia = [], inicio
-    while dia <= fim:
+        # Revê os últimos dias e preenche qualquer dia que tenha faltado por falha anterior.
+        feitos = dias_coletados()
+        revisao = hoje - timedelta(days=DIAS_REVISAO)
+        inicio = min(date.fromisoformat(min(feitos)), revisao) if feitos else revisao
+        todos = [inicio + timedelta(days=n) for n in range((fim - inicio).days + 1)]
+        dias = [d for d in todos if d >= revisao or d.isoformat() not in feitos]
+    falhas = []
+    for dia in dias:
         try:
             r = coletar_dia(dia)
             gravar_dia(dia, r)
@@ -213,7 +218,6 @@ def main():
             print(f"{dia}: FALHA - {e}", file=sys.stderr, flush=True)
             if "recusou" in str(e):
                 break
-        dia += timedelta(days=1)
         time.sleep(PAUSA)
     gravar_indice()
     # Falha visível: o GitHub avisa por e-mail quando a execução termina com erro.
