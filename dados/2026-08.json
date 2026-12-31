@@ -9,6 +9,52 @@
   "publicacoes": 0,
   "registros": []
  },
+ "2026-08-03": {
+  "edicoes": 1,
+  "publicacoes": 2507,
+  "registros": []
+ },
+ "2026-08-04": {
+  "edicoes": 1,
+  "publicacoes": 2416,
+  "registros": [
+   {
+    "processo": "6040.2026/0001813-3",
+    "empresa": "H.B. FORMACAO PROFISSIONAL LTDA",
+    "cnpj": "35428817000140",
+    "documento": "162242210",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ro8ldzCYnDYjUgY0HmYE27jACKE57krbT9LSnuWRyj8FNLLq3UUtOsPSxcqecFxN0XnfYi61MWI1ow1FrekxnUcGarDTwiTpwWVYIJ2A6G5XPZNCOBt6aSnTC0fBmT03"
+   },
+   {
+    "processo": "6040.2026/0001814-1",
+    "empresa": "H.B. FORMACAO PROFISSIONAL LTDA",
+    "cnpj": "35428817000140",
+    "documento": "162243253",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?qjeqaqdlViwi0n16kHqHdSSWbe_k9tKzUMhc4YYOfEfoZezATS4PPi5s-ybHvvM6_GMqr4fgAM0MRBliOMVSYppG0hmTJMrn8cSd10eMNGbEmaszqiGtvjEI8GnZ-1zE"
+   },
+   {
+    "processo": "6040.2026/0001815-0",
+    "empresa": "H.B. FORMACAO PROFISSIONAL LTDA",
+    "cnpj": "35428817000140",
+    "documento": "162243840",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9F__OYNg5hJUn-qWejmdmoDIhou0eKmPoLHK7zk8Yj0-i20CkZvvw6_d-kNvb95jPpH3fiDwJTlcP0uUHuU6Irm0fLmewZngG8SFB77WYhn1isRphIj_9RIjjLIugFJd"
+   },
+   {
+    "processo": "6040.2026/0001821-4",
+    "empresa": "WILMA MACEDO DOS SANTOS LTDA",
+    "cnpj": "59355635000154",
+    "documento": "162304505",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?-ARACGXGiT_9Edzal2rFqHoUSNQEUcWkEzSh0YNZH2pigoo1d7KJIVrBiOelEDFKYshijubNJzrby-unwhP1QB4UzvJoGAE6WCMGUAJXgQ8HPBQtZSwmdXfRHK_q-uEr"
+   },
+   {
+    "processo": "6040.2026/0001822-2",
+    "empresa": "WILMA MACEDO DOS SANTOS LTDA",
+    "cnpj": "59355635000154",
+    "documento": "162304725",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Jni4_eLkFJCz2dubcdoPH5kkZyr-eJqSCkdFuE5mxycFcGWTLi5g0Uuin20SfVCEL2Je_QF9gijpbDHJ-23D9Qe9FGrFDNxQoQ314lwYI9ZRxcCqni8VrZG2YW7rLy98"
+   }
+  ]
+ },
  "2026-08-05": {
   "edicoes": 2,
   "publicacoes": 2587,
@@ -68,6 +114,33 @@
     "cnpj": "07639530002681",
     "documento": "162399863",
     "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fXLZ6BiPsv27p31lNUBTKAaG5gFuWtSLEQab98Qd2OLETwUMx_ZOdjH6yvWgALupxsujoJFmOcON_QRX4am2gSJsA-X6OR9X5NvACYKftkmlPWTj02Q-rCxuqweKfulV"
+   }
+  ]
+ },
+ "2026-08-06": {
+  "edicoes": 1,
+  "publicacoes": 2666,
+  "registros": [
+   {
+    "processo": "6040.2026/0001853-2",
+    "empresa": "COMPANHIA BRASILEIRA DE QUADROS E COMUNICACAO LTDA",
+    "cnpj": "13043407000148",
+    "documento": "162481217",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0_lG72JH1PusgrVTu300FXzah_kK5dF_p7jR85EEYg4wpedOZi5JOBufR2qC1NbPOeM1rO5ew_cFcqaRggkqZ6es-JQJ37I32o_vgyruL-u6m-28FC82wLZJhGx3Q0Br"
+   },
+   {
+    "processo": "6040.2026/0001854-0",
+    "empresa": "ASSOCIACAO DA CIDADE AZUL E ADJACENTES - ACAAD",
+    "cnpj": "11042809000445",
+    "documento": "162498234",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Onvcql-QGTbCrz8TlyWlK2EHnFCFtoZpm5Av9KwE5X71pqEhvx4S7Jrsd9_b2J4bff-BXURTQfNqGmGxAUTNNCx_arwSvHFPKDczxXOCpQP5aaF1xmJgPYBEQzidSMog"
+   },
+   {
+    "processo": "6040.2026/0001855-9",
+    "empresa": "ASSOCIACAO DA CIDADE AZUL E ADJACENTES - ACAAD",
+    "cnpj": "11042809000445",
+    "documento": "162498307",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UUG2gEzRWtdIvYhbX6J5YD94-taXvF7MtpAA_axnwi0BK8tFrsrzsuTf98SsVrrCcADJV1Xi83EneXsWfcfqJfoc_IMSw761od0AvP66NNNGZUl4MpAusYfRzNaorXPG"
    }
   ]
  },
@@ -219,6 +292,64 @@
    }
   ]
  },
+ "2026-08-11": {
+  "edicoes": 1,
+  "publicacoes": 2631,
+  "registros": [
+   {
+    "processo": "6040.2026/0001891-5",
+    "empresa": "AND PARTICIPACOES LTDA",
+    "cnpj": "68390466000184",
+    "documento": "162784007",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GBccAQN-Wz9UtdNjQ6N5JkwxUMNNJZXciASrt5PmyHbuSIylze9TfSKyjBk0mYxE3ORAuVbKRnnIyWCVlSoqbva3xG982zXc_KGFH-96LaXEM3vnPy9zxjXMWr0Lu8ya"
+   }
+  ]
+ },
+ "2026-08-12": {
+  "edicoes": 1,
+  "publicacoes": 2647,
+  "registros": [
+   {
+    "processo": "6040.2026/0001895-8",
+    "empresa": "VILA PARRILLA LTDA",
+    "cnpj": "53522727000103",
+    "documento": "162829953",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?F8i0iCfU7v53OEFVs9TJrGbfGVeueXMN2OWicaX6uk9XfN9eYkaceiX_IwB53iK54QDpo1ZMwQis1V-JfT73X36RRsFlGANyA71wBXUYAFlj4BUkxyzEiZ7IVClDpdly"
+   }
+  ]
+ },
+ "2026-08-13": {
+  "edicoes": 1,
+  "publicacoes": 2649,
+  "registros": []
+ },
+ "2026-08-14": {
+  "edicoes": 1,
+  "publicacoes": 2609,
+  "registros": [
+   {
+    "processo": "6040.2026/0001918-0",
+    "empresa": "VILA PARRILLA LTDA",
+    "cnpj": "53522727000103",
+    "documento": "163015454",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Yik4zEb2wbCV6yLv0XDr8OoUEYl-sZTEUBE4-18PLtvMAfA--8tmrVgmDjwETtygcMQjven6hoE9UuIDiIhIAiIYNoN0iTwPh4eohX2xnHTH_-Q9GgM2FmE9CBq9hcGT"
+   },
+   {
+    "processo": "6040.2026/0001920-2",
+    "empresa": "VILA PARRILLA LTDA",
+    "cnpj": "53522727000103",
+    "documento": "163026401",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?0fpxnIXlpKUb5T51SkqALcvsxxEw3y8hae4XAKDJYncP1X2Xh84N0FVyctOGgjL0Y3DVr9WpBOSRqJ8yUiJBtlX0ENdIiDpw3o9vtFyJM0s6xkyxCpkWuIojWKrc_u9I"
+   },
+   {
+    "processo": "6040.2026/0001921-0",
+    "empresa": "VILA PARRILLA LTDA",
+    "cnpj": "53522727000103",
+    "documento": "163033457",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?EEdVh9Y3ZyB81ccjau8CMnaoYiaBgmvVojIaikIFsr5L9srjzMsleQKQ0k5uppxTW0tOEc5VnrAuuzdcrsSQ8FoimYEP3eE79hu_04ilE6YsKj0GUpOOdnq5lRKdBM-j"
+   }
+  ]
+ },
  "2026-08-15": {
   "edicoes": 0,
   "publicacoes": 0,
@@ -298,6 +429,11 @@
    }
   ]
  },
+ "2026-08-18": {
+  "edicoes": 1,
+  "publicacoes": 2698,
+  "registros": []
+ },
  "2026-08-19": {
   "edicoes": 2,
   "publicacoes": 2741,
@@ -350,6 +486,40 @@
     "cnpj": "09143984000215",
     "documento": "163319905",
     "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tCkz42QPlDh6TL9iBNud9UpqUaKz0t0hWz_aan1TbTmH8vmjWPFpugkQLJADHr96Mqw9REuzVDrScHgUNVPVi1UrtLzL0WSkgS0Mb8lzAElcjR1FqjOqe95_8wvcKVt-"
+   }
+  ]
+ },
+ "2026-08-20": {
+  "edicoes": 1,
+  "publicacoes": 2868,
+  "registros": [
+   {
+    "processo": "6040.2026/0001961-0",
+    "empresa": "MERCADO UNIAO LTDA.",
+    "cnpj": "74212770000134",
+    "documento": "163395160",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?9Y0ZTNpkkQzYNTyiY8ZUMTF0GvW_RbFbXVHegYCwVfsOzbvUPh6MTDOMeysI5X1xb0zeBSabtPBhuHtkPhquAiRWIsSvguQaepmiuKdfvOEQg9vAHVaxURpoxurPjeX_"
+   },
+   {
+    "processo": "6040.2026/0001962-8",
+    "empresa": "MERCADO UNIAO LTDA.",
+    "cnpj": "74212770000134",
+    "documento": "163396192",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Tv7cNs23HzvYGPVrQkVqYbB3iHwznsgcsbeW0oobacy5inkEwUbza1_x8n5WsC2In7duGWdIey-Ioo8gl4vzbwu7GXfuWr6a-Toq4z21Cq5jF8sXVBfA7pHvvkY0puQ-"
+   },
+   {
+    "processo": "6040.2026/0001963-6",
+    "empresa": "MERCADO UNIAO LTDA.",
+    "cnpj": "74212770000134",
+    "documento": "163396648",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GRaqG0bzTyrcL_5QbkXhdb0jLi24K6J1Kp0bdFeioOsvnJfMspzwfiMW6GPx0tN6jZtNypRKiDnPIliWtcNpd7N3Tp88drgAPm26vmURW2u2A-7BNQInlgm98SA-EuMW"
+   },
+   {
+    "processo": "6040.2026/0001964-4",
+    "empresa": "MERCADO UNIAO LTDA.",
+    "cnpj": "74212770000134",
+    "documento": "163397971",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kvZSp6kVzMI5QUAG71C9eN7o0tF47n7fY18BDwxm0uP3M1We8TUPz-jR-9G2Wx-cBUhWdUEMzEvk25YYgEWwa0_1dXx4FJlnoG8aZwvUHko7531M0uMH4x-NgDVQC1ul"
    }
   ]
  },
@@ -441,6 +611,127 @@
     "cnpj": "44719520000124",
     "documento": "163564596",
     "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Dw9fQzWZjaZV6Dme_ClA2bvT2wYHR6lM_DTnYsjSYraDl9JBBWJQAdXbRJUP6pus1TMa6K8SrArVzkvNF22cOL9hAdsoByno9rEUJSsQ3sXIQNF3_7W7CAZaTz7dSkDU"
+   }
+  ]
+ },
+ "2026-08-25": {
+  "edicoes": 1,
+  "publicacoes": 2115,
+  "registros": [
+   {
+    "processo": "6040.2026/0001996-2",
+    "empresa": "DOCTOR PAM CLINICA ODONTOLOGICA LTDA",
+    "cnpj": "66791957000101",
+    "documento": "163675446",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?rSGVbnvcD-96CyaJLcuOO-JS9egMtb0XuhV96f1B-Rx2wqgCxwLdzZSiMMX_k7GPUPw6X2jsl6AiL4p4PK3cBzEXvO_k7FYhg_4wgJ5nv4dHYkicr4HY5rBrIDtD7ynK"
+   },
+   {
+    "processo": "6040.2026/0001998-9",
+    "empresa": "DOCTOR PAM CLINICA ODONTOLOGICA LTDA",
+    "cnpj": "66791957000101",
+    "documento": "163695497",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?UW3-c81ljI2jlg4AS0UOpOiMI5bjRXeId-DyG4WSbmtA8lxlNX_-BH50Y-mDRvKLUDmLITK0qHeybE_rY7A6d93yZen9n0sv4y_ETOwuKvqX3zVbyxN55zF5Mbuc4vaJ"
+   },
+   {
+    "processo": "6040.2026/0001999-7",
+    "empresa": "DOCTOR PAM CLINICA ODONTOLOGICA LTDA",
+    "cnpj": "66791957000101",
+    "documento": "163696326",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Uq51c2q3suQ4RM9dXXBNKT56btJ2ycvDfPP_9EZQnsY7NqcYWgK6x4Bmu0qCuYfep_s4jQ6E-j5bXpZ4JpNbNDRmteQR67mw8EQ-FSZEN74M_IZlvvkdmQs_mHtn-Juw"
+   },
+   {
+    "processo": "6040.2026/0002001-4",
+    "empresa": "LUCIANA DA SILVA NUNES FERREIRA - ESTETICA E SAUDE",
+    "cnpj": "64923018000148",
+    "documento": "163702472",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?j1VGyJjxGhznC84kK_Sk5asOr2A99fHxW_V-FnaNivNqsVbAmH9JLiEV4gZfCJPiwmnqVAZhKUOKxLTVYBkGW8vtj8lMbs01fp0PIL9ynneiL9bsY8Jyob4LkrozcsfS"
+   },
+   {
+    "processo": "6040.2026/0002002-2",
+    "empresa": "LUCIANA DA SILVA NUNES FERREIRA - ESTETICA E SAUDE",
+    "cnpj": "64923018000148",
+    "documento": "163702734",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?WNZjdvsjH6W4Bp7012jMMtU3PEtqDDKBjBwTikN1M_T9tIdGVUqLfFuHUjGqOnxM6Oaw01X66FhStw7pOm7E5amTTfcp961f8BgJCDxvZCs_AUCt8EYH8J5WsTnT999c"
+   },
+   {
+    "processo": "6040.2026/0002003-0",
+    "empresa": "LUCIANA DA SILVA NUNES FERREIRA - ESTETICA E SAUDE",
+    "cnpj": "64923018000148",
+    "documento": "163702873",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Udd4nxK7MaJAmVa8AiWUgzoJaBLqz3_PgGjdr4HEYwlSCJ5k4NHEKlzYgiExhq9fwdmnVKV3v5HJBk93Ket25JxoCQkSjBB8GkHbkvgO8b-HX3_7e1BUoEa-iYwLcMy0"
+   },
+   {
+    "processo": "6040.2026/0002004-9",
+    "empresa": "LUCIANA DA SILVA NUNES FERREIRA - ESTETICA E SAUDE",
+    "cnpj": "64923018000148",
+    "documento": "163703232",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RCeFbD_ymbWcZwdUSuO_2RCB0iGocHVb-QWlvI74EXGqdWwAWrIMLBe-MgEPxthoIsUGuJB8YpZTmz79SC_o5aNMISVqyx8cW06nApLMxHQ4y8rOMt7t5YEA3OEmf9HW"
+   }
+  ]
+ },
+ "2026-08-26": {
+  "edicoes": 1,
+  "publicacoes": 2597,
+  "registros": [
+   {
+    "processo": "6040.2026/0002016-2",
+    "empresa": "L. M. A VISTORIAS AUTOMOTIVAS LTDA",
+    "cnpj": "35269361000112",
+    "documento": "163793612",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?e3DaX4tNonOZU6lBwX82Pdzotjr_EhVP2Ex-Z4G1WrSEz5AIyrap9ENPIwL88DC-0b_5pzK4ej4o_XOUxe-eE3LJvCsttTr-N_z6MJ3HfK48t3ILEDH1kEo-4To1cjaq"
+   },
+   {
+    "processo": "6040.2026/0002017-0",
+    "empresa": "L. M. A VISTORIAS AUTOMOTIVAS LTDA",
+    "cnpj": "35269361000112",
+    "documento": "163794784",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?kOixPNlNp27cvJVuM-5iIWjv3V1vTmxD6xTjOipjxCKWmgktDfpj8ryOy-tHhQDiUnaNXauGPo_OTr_mX3egepYemrE85nsMav-LulitXvrLLKQSifNYTP48fMv3YsqN"
+   }
+  ]
+ },
+ "2026-08-27": {
+  "edicoes": 1,
+  "publicacoes": 3203,
+  "registros": []
+ },
+ "2026-08-28": {
+  "edicoes": 1,
+  "publicacoes": 2617,
+  "registros": [
+   {
+    "processo": "6040.2026/0002032-4",
+    "empresa": "LOCALIZA FLEET S.A.",
+    "cnpj": "02286479018066",
+    "documento": "163985041",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?zmTM-SJJjUEQT9PKNUipQETLE0S3qUiQD53W5JNx1wLueOv6y8S47SAwnXJZ9aoEiOIhH8NxLDfYWOQPjnp0Jbzlx8Km772WHJ1us6z-L8D7v9_XcBcCajhSRYxgo8kI"
+   },
+   {
+    "processo": "6040.2026/0002033-2",
+    "empresa": "LOCALIZA FLEET S.A.",
+    "cnpj": "02286479018066",
+    "documento": "163985109",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?PRxUn5LIGbSKOeXQ6m48VFneXXfXwOzCX4KGP9tQJ6k1V1a7IM-p9DOSwrsZUlbdkfmLh7tUGKqTNmYATSI_Ewkrb4TKBY0qPG6VDSb6KQbhDSAEBkOBbiwtjV5osCqW"
+   },
+   {
+    "processo": "6040.2026/0002034-0",
+    "empresa": "KADIMA CLINICA INTEGRADA LTDA",
+    "cnpj": "67791890000178",
+    "documento": "163993292",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LVm43Gb79YiGDXE1vytw98OSGdPuv0-zrwSrjZWgsJxb_VVyGtNmpbT9aXbdK0QzLAgW8ZEMlb6Kcp4GflAZ5_mIuzP7b8HA9eFW39yLWmH-4K3eHzIG0KNlipWN1aZx"
+   },
+   {
+    "processo": "6040.2026/0002035-9",
+    "empresa": "KADIMA CLINICA INTEGRADA LTDA",
+    "cnpj": "67791890000178",
+    "documento": "163993358",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?MYN34e-yEAS5B7ImaI6Rh_vrWBSls110MB2mReTe1YIPv7QbnNPKpgL-dyM6Q0TmeyhL6lZBvTXEFxDNiaUiib-Vvf_GxdkFopcJKr2MQ6eH8mj7fsS3ud1GD1PAfdV9"
+   },
+   {
+    "processo": "6040.2026/0002036-7",
+    "empresa": "KADIMA CLINICA INTEGRADA LTDA",
+    "cnpj": "67791890000178",
+    "documento": "163993762",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?J5r3587o5-7cgaNltlne2Qo6eoBUbsva3ZsXg4OzLsQdS0eWomHBvj-oV6flE9QO_vbSLJmJXpM428e6PGL-6kp8i1ZraT21eyOabuBGCQgSP6LUhur2CXeHOpllPlFW"
    }
   ]
  },

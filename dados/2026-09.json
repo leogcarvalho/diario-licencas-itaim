@@ -1,4 +1,9 @@
 {
+ "2026-09-01": {
+  "edicoes": 1,
+  "publicacoes": 2548,
+  "registros": []
+ },
  "2026-09-02": {
   "edicoes": 2,
   "publicacoes": 2659,
@@ -37,6 +42,68 @@
     "cnpj": "68189581000195",
     "documento": "164272582",
     "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?sTPXMxzPikZ9LKuHR6nnd0SiP-6PMiXVcx-9Iey4DBFTs0SJW8piE2mCfqPh2IHzE0kzpU5YnydM4u7saLyGjMrJSFEojULEPX88dEufJxKvXXovlYmbx6OAPwRIC147"
+   }
+  ]
+ },
+ "2026-09-03": {
+  "edicoes": 1,
+  "publicacoes": 2703,
+  "registros": [
+   {
+    "processo": "6040.2026/0002079-0",
+    "empresa": "EQUILIBRIUM ESTETICA AVANCADA LTDA",
+    "cnpj": "14271149000110",
+    "documento": "164311520",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?LIMa0DlfYe0spb_OkwwF2uE2Hr3KLESl_9QPAVYy8YvNhlmgjjoK5FQBLuCZ-RV0x-7GJny_6SKCV-wZ9pP-KsxxoqsYHU5YMxjOEN375UGcrqgS4oLZ5jI5Krbbto4u"
+   },
+   {
+    "processo": "6040.2026/0002080-4",
+    "empresa": "EQUILIBRIUM ESTETICA AVANCADA LTDA",
+    "cnpj": "14271149000110",
+    "documento": "164312161",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?AunIEhBAp2MhjuvQVGi7cpOSiPfbIqWowK8WuPpxWYw7AKvcqZHT2i21kOeVdMnNwQYqNauNeQ57o4UzvoBHTGA7XU1UWU93kR-eAD0ixxlHXqGqCLFoHz8n6qvpbtce"
+   },
+   {
+    "processo": "6040.2026/0002081-2",
+    "empresa": "EQUILIBRIUM ESTETICA AVANCADA LTDA",
+    "cnpj": "14271149000110",
+    "documento": "164313718",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?062-zPXTXRkGwbPIAGkzBZ1_W5LB9z1KaPO3wcsF93JlnAc7uM6KwP2b9vjGrYnri8cCco6Yaj8RBHDTDxZuEKCGqQGng-gWGQOHyoblGCdwvnDNALK_1gopPPcGbEzG"
+   },
+   {
+    "processo": "6040.2026/0002082-0",
+    "empresa": "EQUILIBRIUM ESTETICA AVANCADA LTDA",
+    "cnpj": "14271149000110",
+    "documento": "164314383",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eL8z_9dAJWu0XqRTC4HlABlODJH0X-oTyLxoIvqKswXtWPmM9owbasAVXJjDKOUGnT_85wQMAdVHL7VY6iktQMSycX5Vs7UHyXGVCy03dd56vWW625i7cR3wxjE7d_kM"
+   },
+   {
+    "processo": "6040.2026/0002083-9",
+    "empresa": "EQUILIBRIUM ESTETICA AVANCADA LTDA",
+    "cnpj": "14271149000110",
+    "documento": "164315964",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?GtUtAA4pBlh6NEmWmNAn56AvbhiXuceO7VO-ET7suxGL1VjXa_NeoJp94b0b3sgjZJ8BMSBEPtDGqJJRz63XHPbmDuBlI6ePjnWuOP7qkTWkZ5cEqnM3Yih6iaUis7Os"
+   },
+   {
+    "processo": "6040.2026/0002088-0",
+    "empresa": "PSICOSER CLINICA DE PSICOLOGIA LTDA",
+    "cnpj": "35740370000140",
+    "documento": "164334334",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?OGNgQjlw_8DTThpyG8ZE1NTBySg74y73e-0UHtrXWNdEAK2XtkC1aBA-WfGecuA5UEACNBQmVlMbywjzzjK780I5wkUJbDNSqD2kKD0GcG4PLdC8acUGEZO8VGNTVLQ3"
+   },
+   {
+    "processo": "6040.2026/0002095-2",
+    "empresa": "MARIA DAS GRACAS PEDIATRIA S/S",
+    "cnpj": "60902640000119",
+    "documento": "164355757",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?4qMlL-IHkMVgQljIyt-Ahuilbsewdrii_rshiuykKQkVurf_KcSb1hNFdDHqvoJGGDRLuAoCvYHL8MK15ghx6bKdSorQ7ljZDn5i4-FcsrUGP488CgTMi1IEoPN5Di0t"
+   },
+   {
+    "processo": "6040.2026/0002096-0",
+    "empresa": "MARIA DAS GRACAS PEDIATRIA S/S",
+    "cnpj": "60902640000119",
+    "documento": "164356173",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?fb7AFm5mF2oKzI6hwOyPxZBE6md-x5AIQHTY__Wt-nMj2qfg8lhhJ3nyeuC2ou1ZVcOvJFMghOgQlh81DNwFrL-mAMfvz-izrfxth987kUL8BRi9LLrm8EH91N9-IEIo"
    }
   ]
  },
@@ -121,6 +188,16 @@
    }
   ]
  },
+ "2026-09-10": {
+  "edicoes": 1,
+  "publicacoes": 2476,
+  "registros": []
+ },
+ "2026-09-11": {
+  "edicoes": 1,
+  "publicacoes": 2959,
+  "registros": []
+ },
  "2026-09-12": {
   "edicoes": 0,
   "publicacoes": 0,
@@ -130,6 +207,94 @@
   "edicoes": 0,
   "publicacoes": 0,
   "registros": []
+ },
+ "2026-09-14": {
+  "edicoes": 1,
+  "publicacoes": 2773,
+  "registros": []
+ },
+ "2026-09-15": {
+  "edicoes": 1,
+  "publicacoes": 2605,
+  "registros": [
+   {
+    "processo": "6040.2026/0002157-6",
+    "empresa": "CLINICA VETERINARIA CAF ITAIM PAULISTA LTDA",
+    "cnpj": "67771611000104",
+    "documento": "164998841",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?j8BqZlGVCEgIIUAd1_2IbwY86oHcezkw_EWtgHZo426os30kpUT7nIZqs7867CA2NMMgxmgIvNM1KXAD66-DsVGJxu1QXZw5ecFS6RoMvoZlyHAj_BEjnyfELzcz0nl5"
+   },
+   {
+    "processo": "6040.2026/0002161-4",
+    "empresa": "CLINICA VETERINARIA CAF ITAIM PAULISTA LTDA",
+    "cnpj": "67771611000104",
+    "documento": "165001034",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?OUusr2luHM_HNKiEcrt8GZmSgBXVMyST72tyab69XCaTmad7qv3yW4rmKrXNmhdhJpP86HdujugiBUraUqEFMYszaFhjB6P0kgVqKw-c_dhrkdKNMcSXPLEg3aMPeTvN"
+   },
+   {
+    "processo": "6040.2026/0002164-9",
+    "empresa": "CLINICA VETERINARIA CAF ITAIM PAULISTA LTDA",
+    "cnpj": "67771611000104",
+    "documento": "165005042",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?dLVUHjOf5WNJ6nMDLczOV2mpWLZw9OwuMqKlZxXNBSYCL4xQKRTQgJ4gh5-JVL16vw61WS2NZlRWRvA7oH8c_Hnzei_d-F05ZYyIHADbCJ7PTv-Ce6WLb2sz9Knrwk4B"
+   },
+   {
+    "processo": "6040.2026/0002168-1",
+    "empresa": "CLINICA VETERINARIA CAF ITAIM PAULISTA LTDA",
+    "cnpj": "67771611000104",
+    "documento": "165013489",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?XhNnVDXUMGCo0GNIunJknfkvYzZdMplHojufilQHnH9Lup8eTwjR4T1_Fod_cRoVvPFvjtzlE_uhqx7-kXQZYOhlitqAMYOJxf2QAOszPFv5oQkjbHEtp0iJs7qp4FK_"
+   },
+   {
+    "processo": "6040.2026/0002169-0",
+    "empresa": "CLINICA VETERINARIA CAF ITAIM PAULISTA LTDA",
+    "cnpj": "67771611000104",
+    "documento": "165015505",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Ge2q9R86c33zfJgp8EZdtAjbdVU4sXhVe1VVQA9NNTfGIlXgcGbMK4wZjPR0Yt00lGlv3Irrj_dzUvoYKL8-y_IrKw1Bf1jCKn8OqIEsI0QN-nqkIlG6QP69J0o23Zzd"
+   },
+   {
+    "processo": "6040.2026/0002171-1",
+    "empresa": "CLINICA VETERINARIA CAF ITAIM PAULISTA LTDA",
+    "cnpj": "67771611000104",
+    "documento": "165018944",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?o7kAVoryxOdsHuvn6IwBeGrV7Tbzm6ocnrlveBBZrNUu6XqKShDVYx3y6YqELP1NkoV1nbzobFz2dbZ6KgR1wIwp7v868O_8ULFBHlwaaT0B1VGibSUENIvDlk8Q7Whx"
+   },
+   {
+    "processo": "6040.2026/0002172-0",
+    "empresa": "CLINICA VETERINARIA CAF ITAIM PAULISTA LTDA",
+    "cnpj": "67771611000104",
+    "documento": "165017992",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?yc5adizqG20T_Qo2lVCF8UJzcZhL_ysBd8IQFGYcKakReF1ca2Uh5iWUvscqOc6qQuJyaO3mtxo5g6X_QLSnO8gl1mOZ5Mn7M3IguzD-0_o_xfnGR8FWzjhYsGk6eFu1"
+   },
+   {
+    "processo": "6040.2026/0002176-2",
+    "empresa": "DROGARIA VILLA'S FARMA LTDA",
+    "cnpj": "07590697000147",
+    "documento": "165058230",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?FpA3e_riHy_AeJcRZdZHVMpwoIL2OEDHW_ZhViB-uF-ZmLw6SoAq9hmcB5sYjqLmpKP-OBKt5maaYu-BsTYe04rXtJr2NDNkuQipXgV2FbwuRiY5IEPvUotjj_9sDr8c"
+   },
+   {
+    "processo": "6040.2026/0002177-0",
+    "empresa": "DROGARIA VILLA'S FARMA LTDA",
+    "cnpj": "07590697000147",
+    "documento": "165058743",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?6SFaarWhxRKZmBhXDtZr4dZM9JD2roSfjkpm4yMFsErWOYG6UZ0oKC1RTz0J0jHsYAaPHwOSVBvupU3oGWRnHXYddPcZ2X_j-1Po0S6s-9I-XbFhU6frogwIBiW_vYKu"
+   },
+   {
+    "processo": "6040.2026/0002178-9",
+    "empresa": "DROGARIA VILLA'S FARMA LTDA",
+    "cnpj": "07590697000147",
+    "documento": "165061549",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?x14OtjQXdmu2bvNWwo3zR_70IH9sIUCsBNX95m96wPZp7XBOJj9G5BS9m5pUpysOA1tTOHSs7i3-V2lpjk90ut_6JqLf1xD_EmNKzZNTqsA91hXZeKAHJu4u-Vi735Pe"
+   },
+   {
+    "processo": "6040.2026/0002179-7",
+    "empresa": "CLINICA VETERINARIA CAF ITAIM PAULISTA LTDA",
+    "cnpj": "67771611000104",
+    "documento": "165068393",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?DzTCZ0jlFOWtCuNnlxF96cZMFKMQYt_PM5a3L-egDsRhqzpJrGl3W6RNJIRGqm-IBiwKwDjj2lGP38POXDoZm2-RD1QP__yc1z8MO8XxFSKFGfBfgFt-70WqbDc63rUq"
+   }
+  ]
  },
  "2026-09-16": {
   "edicoes": 2,
@@ -150,6 +315,11 @@
     "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?RPU73cs2TsP4I9_qODlWLZLVtHbxWwfAU1SrI4MNoV_vy9eGhQfcemIVee9B9nZbAcldfr2cyUHbNcxXZP_hdhFW-Hw6MV6YqzwL1wwc2mo_k0pRwr3kN8AKv3Gzxj37"
    }
   ]
+ },
+ "2026-09-17": {
+  "edicoes": 1,
+  "publicacoes": 2822,
+  "registros": []
  },
  "2026-09-18": {
   "edicoes": 2,
@@ -174,10 +344,103 @@
   "publicacoes": 0,
   "registros": []
  },
+ "2026-09-21": {
+  "edicoes": 1,
+  "publicacoes": 2742,
+  "registros": [
+   {
+    "processo": "6040.2026/0002218-1",
+    "empresa": "PSICOSER CLINICA DE PSICOLOGIA LTDA",
+    "cnpj": "35740370000140",
+    "documento": "165379853",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?29dfWb5Hb7TM5gNBKb8TrXDmIxCyrg2gTyFwqQoKRqlZNQL1_Q5ObVJSVRpqwpzF_nQq9BOwqxYPeJd_BLBctBsZkgVSC70CCaOP8P-YgB-ryFkabAnr3Sd5GbORynve"
+   },
+   {
+    "processo": "6040.2026/0002219-0",
+    "empresa": "PSICOSER CLINICA DE PSICOLOGIA LTDA",
+    "cnpj": "35740370000140",
+    "documento": "165381262",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?uNQel7rN5v4CIPR2-0dI222TXa7TL08F2l3t8gYb1tTjkVuwpXbA4wk9aEW83naVsks285rxygAtb2MvFybbH9IYs7YeLQ69HmVrGTnf_WMjUb_yzUonZMFeVdG7Be4g"
+   },
+   {
+    "processo": "6040.2026/0002224-6",
+    "empresa": "CARTAO SEM FRONTEIRAS & CURA DIVERGENTE LTDA",
+    "cnpj": "54519254000140",
+    "documento": "165414494",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?HTHPRfjCWnqykgKKgUhZFLi7PCI8QA9iJP3pwKCYPZzEr7Yh03LCCoqF8p2lnDruHcLXIsi9egNvFE6Rn_iG6vbHQSkWjeroXaDyhxtRv6M09pdPTavgMrVK-VxToIum"
+   },
+   {
+    "processo": "6040.2026/0002225-4",
+    "empresa": "CARTAO SEM FRONTEIRAS & CURA DIVERGENTE LTDA",
+    "cnpj": "54519254000140",
+    "documento": "165414658",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?T6TWxFaF28E6icLJ2VvgQ0m7bOC4N28d0f7FEsY-U7NdzM_Au3f3znBH98KJxKFL3fshOyk88RleKTNjKKkQpaOU3zvCyXQgrYuXrtRqmJaBGWoGs1xHdlOj-I7beEPj"
+   }
+  ]
+ },
  "2026-09-22": {
   "edicoes": 2,
   "publicacoes": 3047,
   "registros": []
+ },
+ "2026-09-23": {
+  "edicoes": 1,
+  "publicacoes": 2643,
+  "registros": []
+ },
+ "2026-09-24": {
+  "edicoes": 1,
+  "publicacoes": 2833,
+  "registros": [
+   {
+    "processo": "6040.2026/0002254-8",
+    "empresa": "ADEGA TABACARIA DO NINAO LTDA",
+    "cnpj": "47911638000148",
+    "documento": "165704176",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?R5NsFyx1QWxEo2HZG_qhB1L0UwLklwtxgcmuk61mr63_D7fXeJj9a3eunwHHvwpRxoEjdWYPjLG3kghLOUUKhL72RG_eblQl_yG_G-H-tTEkDwuhrUcBPgOzJ0T_Nz5J"
+   },
+   {
+    "processo": "6040.2026/0002255-6",
+    "empresa": "ADEGA TABACARIA DO NINAO LTDA",
+    "cnpj": "47911638000148",
+    "documento": "165704223",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ZxZlIbz7ellfz2oVJnedwdWd7Lz_toiPlfe6QOAY1786wwkJ3zN8fmZaxIak1mv80nIYdcwztMs6qXylukPTZnL8lDkNrFoIA2FtasoowpouxNXrNcHLCsKP4BYgEqsJ"
+   },
+   {
+    "processo": "6040.2026/0002256-4",
+    "empresa": "ADEGA TABACARIA DO NINAO LTDA",
+    "cnpj": "47911638000148",
+    "documento": "165704580",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?4W0JhZqIEUMqlnbLFoS6fcNCa3TmfI1EOWe4Y3gxUm17Cf6H5x22CbGgcFpXNTAgMAzi_NQMDAJr9j9dOr7BqkfnLAu3Y_Gv0EqSh_KMFOgfHmPe5ItAzbFizIiqbUf8"
+   }
+  ]
+ },
+ "2026-09-25": {
+  "edicoes": 1,
+  "publicacoes": 2686,
+  "registros": [
+   {
+    "processo": "6040.2026/0002259-9",
+    "empresa": "OLIVEIRA COMERCIO DE SUCATAS LTDA",
+    "cnpj": "63950065000118",
+    "documento": "165715718",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?QimpmwJvLvjT-Kk3d8VM1XJt1zuIQE2mWUBJn7oekog0CUZUtVcl9PvrX_4Js5WQqSg1apz-YU3A15WCHt8wj_B7cUhXrDUOghjzM1svanGRFsZA--s6BPUvdTKMWaDG"
+   },
+   {
+    "processo": "6040.2026/0002261-0",
+    "empresa": "OLIVEIRA COMERCIO DE SUCATAS LTDA",
+    "cnpj": "63950065000118",
+    "documento": "165718523",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?On5TSupgwgkbnFZ4WrzBSlQb_HubPD5fsN7199gQiRCHu5O5mCZnaz3cvpdPkkQCBguKRZBcf2m7yPr9c39Ld4-OZjd-_iKaXIw9J7xPghzGgc8Rlhx5bnWoS2TfJwGM"
+   },
+   {
+    "processo": "6040.2026/0002272-6",
+    "empresa": "TENNESSEE CARNES LTDA",
+    "cnpj": "05258106000618",
+    "documento": "165779196",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?_5O5FHaRnNZbn80UYW0XtKKsUgNAwb_cCeaD6Re_skcvDIqkw9gHxCJJ-T2Oj1bkV0x9iLg-ATbmMcCGHFpH7LrJ-nJD31Mn06PNIUbEtswoOWr8UhNEWncRFz_DScH1"
+   }
+  ]
  },
  "2026-09-26": {
   "edicoes": 0,
@@ -188,5 +451,156 @@
   "edicoes": 0,
   "publicacoes": 0,
   "registros": []
+ },
+ "2026-09-28": {
+  "edicoes": 1,
+  "publicacoes": 2765,
+  "registros": [
+   {
+    "processo": "6040.2026/0002273-4",
+    "empresa": "JESSYCA CRISTINA BARBOSA GONCALVES DA SILVA",
+    "cnpj": "09217663000137",
+    "documento": "165795918",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?P9Zv1HGQHz8fNU3CE8KoG8UCAS6pvpilugbM1VbomgrMvfV84MoWBB3bEu0WRTwk98k8TMKc_p0Zoa2fx_eVq9cC8eR1UTbYtPTwA9yMesv2XmH7pW8Zuc8UDHdmkYjX"
+   },
+   {
+    "processo": "6040.2026/0002279-3",
+    "empresa": "CS BRASIL FROTAS S.A.",
+    "cnpj": "27595780006238",
+    "documento": "165855872",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?U6aVF5PRS8HaGQ2sOCom1g5JSgSj3MJuJMl0Lxb5V65FUFD7hgrka_LwyTiXHUruqzK8yba9mTfh_ytcCjT7KfeQFX2IJ9MdpYtHlQyjHU63kX6fzG0LpN20NbmqJoDL"
+   },
+   {
+    "processo": "6040.2026/0002280-7",
+    "empresa": "CS BRASIL FROTAS S.A.",
+    "cnpj": "27595780006238",
+    "documento": "165856102",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?JnHd6cQMiGEgEfzqooPM87BecwW2TuHxVNLxsCUJVd3Uo972uQxu-tI0OTUfBPGLb_d55NDab9Efhr4dw_DR8DQpM9gPlCzlco9ZSZb7UzcW7EL6VRyVxWzIZjfN9LbJ"
+   },
+   {
+    "processo": "6040.2026/0002281-5",
+    "empresa": "CS BRASIL FROTAS S.A.",
+    "cnpj": "27595780006238",
+    "documento": "165857056",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?5R-zkmFj_pBezoPgA-_ZWA56o6nX7kZFEjhpEYbTl6VP-p0d56p1z0lHfRMl-7SkB6_M8K5icxcguI-TPosIk4qE21MqRBLe6dWU5UPb5tdUntsK8HLmNbkGKwAu8vt4"
+   },
+   {
+    "processo": "6040.2026/0002282-3",
+    "empresa": "CS BRASIL FROTAS S.A.",
+    "cnpj": "27595780006238",
+    "documento": "165857226",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?j2MMVYKdWVCOM720ThQtYnuc8NFdDdGqR5sjyahSmI8qZMDrbplOmg0zDa6hgEH0Zc70PL77E9VKFYg9vXoZlvtE6BOXMw1VF7ArnKYVoMJP5WBlj5sZ2kxrWAOGYjAA"
+   },
+   {
+    "processo": "6040.2026/0002283-1",
+    "empresa": "CS BRASIL FROTAS S.A.",
+    "cnpj": "27595780006238",
+    "documento": "165857811",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2wRzS6EOxSupxNRaD3SJD5KCK57YCX9vGKKXl_7xWQNh2F9XuJPsiRlpVfkQG2ToiGAYpOOrwfu71yc58NH_W4N8wXJ5cFnHaqLACPu4M2aKY57SwcJfIv8TWOgxueU8"
+   },
+   {
+    "processo": "6040.2026/0002284-0",
+    "empresa": "NUTRI MED CARE ASSISTENCIAL LTDA",
+    "cnpj": "41753725000138",
+    "documento": "165870112",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?tz7JQGNAP6zZkzze83oZigOEWiHZ4yRMwCU2QyX7e19Qg2DNOwhmTNAX-ErFmdXfXqUOwnUzjJ79IpF5SEgcbJDyfp22AIZyLWcK64l2EBLsY1-BzHTjTzVWoPU4EiRs"
+   },
+   {
+    "processo": "6040.2026/0002285-8",
+    "empresa": "NUTRI MED CARE ASSISTENCIAL LTDA",
+    "cnpj": "41753725000138",
+    "documento": "165870269",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?Bk3IxhJ0BS-XaGxlJez3sZPDcBdn2SaZYvg7FIrkiBxtWmQwfltrV1-u-x4f1u8Bmya58r8k2_RfI2R_4GW-Z7X5bBRPoN6TmDhJKfP3Rqcvi4Ifiy8nWvSxAwrXau88"
+   },
+   {
+    "processo": "6040.2026/0002286-6",
+    "empresa": "NUTRI MED CARE ASSISTENCIAL LTDA",
+    "cnpj": "41753725000138",
+    "documento": "165870278",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?a0CByPPo7jsKUt9wlJUvJBfQcEmtZWtNZ_jM2Y2Rsg-OgDumEFHr6IT3tIAbA5PR0sZxyfAADd_nXtNzer-2lrDm1DkUjo5FpWrRea8uw00JXfFq5EesxpYWYoYAaCEx"
+   }
+  ]
+ },
+ "2026-09-29": {
+  "edicoes": 1,
+  "publicacoes": 2496,
+  "registros": [
+   {
+    "processo": "6040.2026/0002289-0",
+    "empresa": "NUTRI MED CARE ASSISTENCIAL LTDA",
+    "cnpj": "41753725000138",
+    "documento": "165961004",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?eHj_IvfVVURMvujile2gMdM5NF92CCMK3URjD1HRbJZsVU9oGKzfqdul94Z0pRbMNMgP_-1ONpgXpsT869xdeuNJRHxXWXgVgUq1vyRSLXItKTa7V78tOddJszzN-lxV"
+   },
+   {
+    "processo": "6040.2026/0002290-4",
+    "empresa": "NUTRI MED CARE ASSISTENCIAL LTDA",
+    "cnpj": "41753725000138",
+    "documento": "165961449",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?TMR4u4AGqDRVAa-CoPmQGo2pb5lWTIn1-ogZAr_kMdJVymwWOvEBCPyMMglHnl7_fkFpm2wX_uKM4xwAoaQsp4vh2y8kONp-r-4IS0W2F9KGJ4JuXucGOPqEJeySA-yd"
+   },
+   {
+    "processo": "6040.2026/0002291-2",
+    "empresa": "NUTRI MED CARE ASSISTENCIAL LTDA",
+    "cnpj": "41753725000138",
+    "documento": "165961592",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?wllkY7ntJIkQH-YavHm9_NpPlUVdYhb2CZ5ya6lYhUDS05Jwi3_ptfNsFmTIHNaNxhhpe8XRLIOAYDDWQc-fag6wZpJTmRCpA4L3CWdjzb9W_iS6P2xnTUzzHFpVfKWl"
+   },
+   {
+    "processo": "6040.2026/0002292-0",
+    "empresa": "NUTRI MED CARE ASSISTENCIAL LTDA",
+    "cnpj": "41753725000138",
+    "documento": "165961845",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?3yIjrBsrPdn_ArAQzpQGSuRHDoo59zaFoktBW0jNd9Siy0jbRMWahRy-C86SjqjsmvaleDz3du30qv7MxCbiTvoNIpC90RhTM_c0gdZaGlSKoPbdKuGu22SOjH8R7cFl"
+   },
+   {
+    "processo": "6040.2026/0002293-9",
+    "empresa": "NUTRI MED CARE ASSISTENCIAL LTDA",
+    "cnpj": "41753725000138",
+    "documento": "165962011",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?vaXMIkB8Wz-eKOr5JxD8TYYHCWaUrFho774C1VwXM5Au4Zlg6cfI7zwa9JJBKmiDi8-KrOo7r0MgsK3Hs4RgicWKe0GvqrEoQGJaskBLZNTJ35DM-FrRhOJRiAp67xAN"
+   },
+   {
+    "processo": "6040.2026/0002294-7",
+    "empresa": "NUTRI MED CARE ASSISTENCIAL LTDA",
+    "cnpj": "41753725000138",
+    "documento": "165962123",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?ibPRInX9yocXS2lEmRwbUH6jNVWUYdRAveuEdXj1fn6Hw6n3Nwl67-MBbsy5oqAQOaJ9YRkT1VeyMh3rDuwi5SyIGQ6vGfTLxbpMwVXQe1g4ZNjSfDVtofxiKTpEiD0D"
+   },
+   {
+    "processo": "6040.2026/0002295-5",
+    "empresa": "NUTRI MED CARE ASSISTENCIAL LTDA",
+    "cnpj": "41753725000138",
+    "documento": "165962381",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?g5wkJWJcaCiZP6hgVI8Lazbsd3w91bKBLdaccryhi9drx8M0_Idkhc0QPVTDqy5_ereG0lamwQ2Sa3OunNs6XDQ1RL9tSSzJs3PWYH4QAWKJXHOKx6HAIKOUvEbu5FRN"
+   },
+   {
+    "processo": "6040.2026/0002296-3",
+    "empresa": "NUTRI MED CARE ASSISTENCIAL LTDA",
+    "cnpj": "41753725000138",
+    "documento": "165962470",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?KzoyNAItpK7mfc-dUgAkQ75TYZYSSZ6WR-gQq1sPgZkpfbSqSDST6Kmp18UsRXg4m-ANvIjf35p9-d3hTEgwv553KA2zMhOHZoNIbHTkDWzjDvM4tcNZT0T82SekoSYL"
+   }
+  ]
+ },
+ "2026-09-30": {
+  "edicoes": 1,
+  "publicacoes": 2979,
+  "registros": [
+   {
+    "processo": "6040.2026/0002300-5",
+    "empresa": "OLIVEIRA COMERCIO DE SUCATAS LTDA",
+    "cnpj": "63950065000118",
+    "documento": "165988481",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?B-TQuSL56s_w_t78K1HGLAhjVSmVoidL5Vsk-RFcgVUe-GYk4SdDotVe7ojxHbpNzC23gq1Q2az8Ufm_IsgrZ813S37MRqsh_S-YuuF3ZK0EdGqhgeRn-9VIorev8dIg"
+   },
+   {
+    "processo": "6040.2026/0002301-3",
+    "empresa": "OLIVEIRA COMERCIO DE SUCATAS LTDA",
+    "cnpj": "63950065000118",
+    "documento": "165989106",
+    "url": "https://diariooficial.prefeitura.sp.gov.br/md_epubli_visualizar.php?2vna79uvZ1bZhQQ2MbymwgKFBruos4ftcO1gyrqetmTZeZ1yv2HHRTGUdwF0HzzYoYFH7FkHDliRL_DBK8p2Lhdxo3a3KkDadpVtskjJW88RiRCpJXBZv2PLJqxp5u1z"
+   }
+  ]
  }
 }
