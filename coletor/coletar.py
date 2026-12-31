@@ -26,6 +26,7 @@ AGENTE = "diario-licencas-coletor/1.0"
 ORGAO = "itaim paulista"
 DADOS = Path(__file__).resolve().parent.parent / "dados"
 FUSO = timezone(timedelta(hours=-3))  # São Paulo, sem horário de verão
+INICIO = date(2026, 7, 1)  # começo do histórico
 DIAS_REVISAO = 5   # edições extras podem sair depois da primeira coleta
 PAUSA = 1.0        # segundos entre requisições, para não pesar no portal
 
@@ -120,7 +121,9 @@ def coletar_dia(dia):
         # Só aceita "dia sem Diário" se o portal disser isso; senão, o site pode ter mudado.
         if f"Sem publicações no dia {dta}" in limpar(primeira):
             return {"edicoes": 0, "publicacoes": 0, "registros": []}
-        raise ErroColeta(f"{dta}: página em formato inesperado ({len(primeira)} caracteres)")
+        # Com uma única edição no dia, a página não traz o seletor de edições.
+        if not RX_MARCAS.search(primeira):
+            raise ErroColeta(f"{dta}: página em formato inesperado ({len(primeira)} caracteres)")
     paginas = [primeira]
     for id_edicao, _, selecionada in edicoes:
         if not selecionada:
@@ -135,7 +138,7 @@ def coletar_dia(dia):
             registros[r["documento"] or r["processo"] or r["texto"]] = r
     if total == 0:
         raise ErroColeta(f"{dta}: há edição, mas nenhuma publicação foi lida; o site pode ter mudado")
-    return {"edicoes": len(edicoes), "publicacoes": total,
+    return {"edicoes": len(paginas), "publicacoes": total,
             "registros": sorted(registros.values(), key=lambda r: (r["processo"] or "", r["documento"] or ""))}
 
 
@@ -202,8 +205,7 @@ def main():
         # Revê os últimos dias e preenche qualquer dia que tenha faltado por falha anterior.
         feitos = dias_coletados()
         revisao = hoje - timedelta(days=DIAS_REVISAO)
-        inicio = min(date.fromisoformat(min(feitos)), revisao) if feitos else revisao
-        todos = [inicio + timedelta(days=n) for n in range((fim - inicio).days + 1)]
+        todos = [INICIO + timedelta(days=n) for n in range((fim - INICIO).days + 1)]
         dias = [d for d in todos if d >= revisao or d.isoformat() not in feitos]
     falhas = []
     for dia in dias:

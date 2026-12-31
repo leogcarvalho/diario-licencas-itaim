@@ -58,6 +58,15 @@ class Testes(unittest.TestCase):
         finally:
             coletar.requisitar = original
 
+    def test_dia_com_edicao_unica_sem_seletor(self):
+        original = coletar.requisitar
+        try:
+            coletar.requisitar = lambda *a, **k: ITAIM + pub("1", despacho("6040.2026/0000001-1"))
+            r = coletar.coletar_dia(coletar.date(2026, 7, 1))
+            self.assertEqual((r["edicoes"], r["publicacoes"], len(r["registros"])), (1, 1, 1))
+        finally:
+            coletar.requisitar = original
+
 
 if __name__ == "__main__":
     unittest.main()
