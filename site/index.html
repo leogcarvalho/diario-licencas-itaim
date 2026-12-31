@@ -134,8 +134,9 @@ async function consultar(de,ate){
     for(const r of g){
       const li=el('li'),t=el('time',br(r.data));t.dateTime=r.data;
       li.append(t,el('span',r.processo||'Processo não identificado'));
-      if(/^https:\/\/diariooficial\.prefeitura\.sp\.gov\.br\//.test(r.url||'')){
-        const a=el('a','Ver documento');a.href=r.url;a.target='_blank';a.rel='noopener';
+      const url=(r.url||'').replace(/^http:/,'https:');
+      if(/^https:\/\/diariooficial\.prefeitura\.sp\.gov\.br\//.test(url)){
+        const a=el('a','Ver documento');a.href=url;a.target='_blank';a.rel='noopener';
         a.setAttribute('aria-label','Ver documento do processo '+(r.processo||''));li.append(a);
       }
       if(r.texto)li.append(el('p',r.texto,'texto'));
