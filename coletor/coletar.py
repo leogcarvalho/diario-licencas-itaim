@@ -175,8 +175,8 @@ def sondar(dia):
     pagina = requisitar(f"{BASE}&dta={urllib.parse.quote(dia.strftime('%d/%m/%Y'), safe='')}")
     print(f"{dia}: {len(pagina)} caracteres, edições={ler_edicoes(pagina)}, publicações={extrair(pagina)[0]}, "
           f"diarioaberto={'diarioaberto' in pagina}, select={'selectEdicoes' in pagina}")
-    if len(pagina) < 40000:
-        print("   texto:", limpar(re.sub(r"<(script|style).*?</\1>", " ", pagina, flags=re.S))[-600:])
+    texto = limpar(re.sub(r"<(script|style|select).*?</\1>", " ", pagina, flags=re.S))
+    print("   trechos:", [texto[max(0, m.start() - 60):m.end() + 60] for m in re.finditer(r"(?i)edi[çc][ãa]o|publica[çc]", texto)][:8])
 
 
 def main():
