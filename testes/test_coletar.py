@@ -41,6 +41,11 @@ class Testes(unittest.TestCase):
         _, r = coletar.extrair(ITAIM + pub("9", despacho("6040.2026/0000001-1", fim=fim)))
         self.assertEqual(r[0]["cnpj"], "12ABC34501DE35")
 
+    def test_cnpj_sem_zero_inicial(self):
+        self.assertEqual(coletar.arrumar_cnpj("4322696000123"), "04322696000123")
+        self.assertEqual(coletar.arrumar_cnpj("4322696000124"), "4322696000124")  # inválido: mantém como publicado
+        self.assertTrue(coletar.cnpj_valido("12ABC34501DE35"))
+
     def test_edicoes(self):
         p = ('<select id="selectEdicoes" class="x"><option value="2" selected="selected">313&ordf; Extra</option>'
              '<option value="1">312&ordf;</option></select>')

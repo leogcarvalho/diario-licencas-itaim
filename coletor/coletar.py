@@ -79,7 +79,24 @@ RX_MARCAS = re.compile(
 RX_DOCUMENTO = re.compile(r'Documento:\s*<a[^>]*href="([^"]+)"[^>]*>\s*(\d+)', re.S)
 RX_PROCESSO = re.compile(r"\b\d{4}\.\d{4}/\d{7}-\d\b")
 # Desde julho de 2026 o CNPJ pode ter letras.
-RX_EMPRESA = re.compile(r"\bA empresa (.+?) CNPJ:? ([0-9A-Z./-]{14,18}) teve sua licença deferida", re.I)
+RX_EMPRESA = re.compile(r"\bA empresa (.+?) CNPJ:? ([0-9A-Z./-]{8,18}) teve sua licença deferida", re.I)
+
+
+def cnpj_valido(c):
+    if len(c) != 14 or not c[12:].isdigit():
+        return False
+    for fim in (12, 13):
+        soma = sum((ord(x) - 48) * (2 + (fim - 1 - i) % 8) for i, x in enumerate(c[:fim]))
+        if int(c[fim]) != (0 if soma % 11 < 2 else 11 - soma % 11):
+            return False
+    return True
+
+
+def arrumar_cnpj(publicado):
+    """Tira a pontuação e repõe os zeros iniciais que o Diário às vezes omite."""
+    c = re.sub(r"[./-]", "", publicado).upper()
+    completo = c.zfill(14)
+    return completo if cnpj_valido(completo) else c
 
 
 def extrair(pagina):
@@ -103,7 +120,7 @@ def extrair(pagina):
         reg = {
             "processo": proc.group(0) if proc else None,
             "empresa": emp.group(1).strip() if emp else None,
-            "cnpj": re.sub(r"[./-]", "", emp.group(2)).upper() if emp else None,
+            "cnpj": arrumar_cnpj(emp.group(2)) if emp else None,
             "documento": doc.group(2) if doc else None,
             "url": html.unescape(doc.group(1)) if doc else None,
         }
