@@ -7,7 +7,7 @@ Mostra as Licenças de Funcionamento do Empreenda Fácil **deferidas** pela Subp
 - `coletor/coletar.py`: lê todas as edições do dia e extrai os deferimentos. Só usa a biblioteca padrão do Python.
 - `dados/`: um arquivo por mês, só com os deferimentos. Os diários não são guardados.
 - `site/`: a página de consulta.
-- `.github/workflows/coleta.yml`: coleta todo dia por volta das 8h (São Paulo) e publica o site.
+- `.github/workflows/coleta.yml`: tenta coletar todo dia às 5h23, 6h23, 7h23 e 8h07 (São Paulo) e publica o site. O GitHub pode atrasar esses horários.
 
 A cada coleta, os últimos 5 dias são revistos, para pegar edições extras, e dias que falharam são tentados de novo. Se algo falhar, a execução termina com erro em **Actions**.
 

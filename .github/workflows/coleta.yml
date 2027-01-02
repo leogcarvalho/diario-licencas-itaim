@@ -2,7 +2,12 @@ name: coleta e publicação
 
 on:
   schedule:
-    - cron: "7 11 * * *"   # 8h07 em São Paulo (o GitHub pode atrasar um pouco)
+    # O GitHub pode atrasar os agendamentos em horas; por isso, várias tentativas.
+    # O Diário costuma sair antes das 6h30. Repetir a coleta não duplica dados.
+    - cron: "23 8 * * *"    # 5h23 em São Paulo
+    - cron: "23 9 * * *"    # 6h23
+    - cron: "23 10 * * *"   # 7h23
+    - cron: "7 11 * * *"    # 8h07
   workflow_dispatch:
     inputs:
       de:
